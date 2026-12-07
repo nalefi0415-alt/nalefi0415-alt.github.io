@@ -1,0 +1,712 @@
+/* 공통 스타일: 모든 페이지에서 이 파일만 사용 */
+* {
+
+  box-sizing: border-box
+}
+
+body {
+  margin: 0;
+  color: #694638;
+  font-family: "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  background: #fff8ed;
+  background-image: radial-gradient(#ead5c0 1px, transparent 1px);
+  background-size: 24px 24px
+}
+
+a {
+  color: inherit;
+  text-decoration: none
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 18px 4%;
+  background: #efb0b9;
+  border: 2px solid #a57768;
+  border-radius: 24px;
+  margin: 12px 1% 0
+}
+
+.logo {
+  font-size: clamp(20px, 2.3vw, 38px);
+  font-weight: 900;
+  color: #fff;
+  text-shadow: 1px 2px #a86c68
+}
+
+nav {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap
+}
+
+nav a,
+.cta,
+.categorynav a {
+  padding: 12px 22px;
+  border-radius: 40px;
+  font-weight: 800
+}
+
+nav a[aria-current],
+nav a:hover,
+.cta,
+.categorynav a {
+  background: #ffedb8;
+  border: 1px solid #9e7662
+}
+
+main {
+  width: 98%;
+  margin: 16px auto 28px
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  min-height: 42vh;
+  border: 2px solid #a57768;
+  border-radius: 24px;
+  overflow: hidden;
+  background: #fff3e3;
+  padding: 24px 3%;
+  position: relative
+}
+
+.hero:before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 15px;
+  background: repeating-linear-gradient(90deg, #efb0b9 0 65px, #fff0d9 65px 130px)
+}
+
+.hero h1 {
+  font-size: clamp(40px, 6vw, 110px);
+  margin: 12px 0;
+  font-weight: 900;
+  letter-spacing: -.04em
+}
+
+.hero p {
+  font-size: clamp(16px, 2vw, 30px);
+  font-weight: 700
+}
+
+.hero img {
+  width: 100%;
+  max-height: 44vh;
+  object-fit: contain;
+  border-radius: 20px
+}
+
+.eyebrow {
+  font-weight: 700;
+  letter-spacing: .13em;
+  color: #a36d65
+}
+
+.homecards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-top: 18px
+}
+
+.panel,
+.catalog,
+.tabs {
+  border: 2px solid #b68b78;
+  border-radius: 24px;
+  background: #fffaf2;
+  overflow: hidden
+}
+
+.panel {
+  text-align: center;
+  padding: 0 0 22px;
+  background: #fff0ed
+}
+
+.panel:nth-child(2) {
+  background: #fff4df
+}
+
+.panel h2,
+.catalog h2 {
+  margin: 0;
+  padding: 18px;
+  background: #f5c9ce;
+  font-size: clamp(22px, 2.5vw, 40px)
+}
+
+.panel:nth-child(2) h2 {
+  background: #f9dfac
+}
+
+.panel p {
+  font-size: clamp(16px, 1.6vw, 24px);
+  font-weight: 700;
+  line-height: 1.5
+}
+
+.panel img {
+  display: block;
+  width: 65%;
+  height: clamp(120px, 15vw, 240px);
+  object-fit: contain;
+  margin: 0 auto 12px;
+  border-radius: 18px
+}
+
+.cta {
+  display: inline-block;
+  font-size: 20px
+}
+
+.cta:hover,
+.bread:hover {
+  background: #f8d5da
+}
+
+.heading {
+  text-align: center;
+  font-size: clamp(32px, 4vw, 64px);
+  margin: 30px 0 8px
+}
+
+.intro {
+  text-align: center;
+  font-size: 20px;
+  margin-bottom: 26px
+}
+
+.tabs {
+  padding: 24px;
+  max-width: 1500px;
+  margin: auto;
+  text-align: center
+}
+
+.control {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0
+}
+
+.tab,
+.choice {
+  display: inline-block;
+  cursor: pointer;
+  border: 1px solid #b68b78;
+  background: #f8e7ce;
+  padding: 16px 30px;
+  border-radius: 15px;
+  font-weight: 700;
+  margin: 5px
+}
+
+.control:checked+label {
+  background: #efb0b9;
+  outline: 2px solid #a57768
+}
+
+.control:focus-visible+label,
+a:focus-visible,
+summary:focus-visible {
+  outline: 3px solid #795344;
+  outline-offset: 3px
+}
+
+.tabbody,
+.result {
+  display: none
+}
+
+.tabbody {
+  padding: 20px 0
+}
+
+.breadgrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  padding: 16px
+}
+
+.bread {
+  display: block;
+  background: #fff5e5;
+  border: 1px solid #d3b49b;
+  border-radius: 18px;
+  padding: 14px;
+  text-align: center;
+  min-width: 0
+}
+
+.bread img {
+  width: 100%;
+  max-width: 180px;
+  display: block;
+  margin: auto
+}
+
+.bread strong,
+.bread small,
+.bread span {
+  display: block;
+  margin: 5px
+}
+
+.bread small {
+  color: #886b59
+}
+
+.bread span {
+  font-size: 13px
+}
+
+.bread summary {
+  cursor: pointer;
+  list-style: none
+}
+
+.bread summary::-webkit-details-marker {
+  display: none
+}
+
+.bread:target {
+  outline: 3px solid #b77a86
+}
+
+.tags {
+  color: #9a5968;
+  font-weight: 700
+}
+
+.categorynav {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 20px
+}
+
+.catalog {
+  margin: 20px auto;
+  max-width: 1500px;
+  scroll-margin-top: 15px
+}
+
+.catalog:nth-of-type(2) h2 {
+  background: #f9dfac
+}
+
+.catalog:nth-of-type(3) h2 {
+  background: #e6d8ed
+}
+
+.catalog:nth-of-type(4) h2 {
+  background: #dfead2
+}
+
+.result h3 {
+  margin: 28px 0 0
+}
+
+.result {
+  margin-top: 15px;
+  border-top: 1px dashed #c5a18c
+}
+
+
+#tab0:checked~.t0 {
+  display: block
+}
+
+#c00:checked~.r00 {
+  display: block
+}
+
+#c01:checked~.r01 {
+  display: block
+}
+
+#c02:checked~.r02 {
+  display: block
+}
+
+#c03:checked~.r03 {
+  display: block
+}
+
+#tab1:checked~.t1 {
+  display: block
+}
+
+#c10:checked~.r10 {
+  display: block
+}
+
+#c11:checked~.r11 {
+  display: block
+}
+
+#c12:checked~.r12 {
+  display: block
+}
+
+#c13:checked~.r13 {
+  display: block
+}
+
+#tab2:checked~.t2 {
+  display: block
+}
+
+#c20:checked~.r20 {
+  display: block
+}
+
+#c21:checked~.r21 {
+  display: block
+}
+
+#c22:checked~.r22 {
+  display: block
+}
+
+#c23:checked~.r23 {
+  display: block
+}
+
+/* 반응형: 작은 PC, 태블릿, 모바일 */
+@media(max-width:900px) {
+  header {
+    flex-wrap: wrap;
+    justify-content: center
+  }
+
+  .hero {
+    min-height: 0
+  }
+
+  .breadgrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr))
+  }
+
+  .panel img {
+    width: 85%
+  }
+}
+
+@media(max-width:600px) {
+  header {
+    padding: 12px 6px
+  }
+
+  nav {
+    justify-content: center;
+    gap: 3px
+  }
+
+  nav a {
+    font-size: 12px;
+    padding: 8px
+  }
+
+  .hero,
+  .homecards {
+    grid-template-columns: 1fr
+  }
+
+  .hero {
+    text-align: center;
+    padding: 25px 12px
+  }
+
+  .hero img {
+    max-height: none
+  }
+
+  .panel img {
+    height: 150px
+  }
+
+  .tabs {
+    padding: 10px
+  }
+
+  .tab,
+  .choice {
+    padding: 10px 14px
+  }
+
+  .breadgrid {
+    gap: 8px;
+    padding: 8px
+  }
+
+  .bread {
+    padding: 8px
+  }
+
+  .intro {
+    font-size: 16px
+  }
+
+  .categorynav a {
+    padding: 8px 12px;
+    font-size: 14px
+  }
+}
+
+/* 통합 페이지: 순수 CSS 탭, 도감 링크는 :target으로 전환 */
+.guide-shell {
+  max-width: 1500px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  position: relative
+}
+
+.guide-tab {
+  cursor: pointer;
+  text-align: center;
+  padding: 22px 8px;
+  border: 2px solid #b68b78;
+  border-radius: 24px 24px 0 0;
+  background: #fff4df;
+  font-size: clamp(18px, 2.5vw, 34px);
+  font-weight: 900
+}
+
+.guide-shell>.control:checked+label {
+  outline: none;
+  background: #efb0b9
+}
+
+.guide-pane {
+  grid-column: 1/-1;
+  display: none;
+  border: 2px solid #b68b78;
+  border-radius: 0 0 24px 24px;
+  background: #fffaf2;
+  padding: 20px;
+  min-width: 0
+}
+
+#guide-taste:checked~.taste-pane,
+#guide-book:checked~.book-pane {
+  display: block
+}
+
+.guide-shell:has(.book-pane :target) .taste-pane {
+  display: none
+}
+
+.guide-shell:has(.book-pane :target) .book-pane {
+  display: block
+}
+
+.guide-shell:has(.book-pane :target) label[for=guide-taste] {
+  background: #fff4df
+}
+
+.guide-shell:has(.book-pane :target) label[for=guide-book] {
+  background: #efb0b9
+}
+
+/* 지도와 나라별 이야기 */
+.journey-map {
+  position: relative;
+  max-width: 1500px;
+  margin: auto;
+  border: 2px solid #b68b78;
+  border-radius: 24px;
+  overflow: hidden;
+  background: #fff3e3
+}
+
+.journey-map>img {
+  width: 100%;
+  display: block
+}
+
+.map-pin {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  background: #fffaf2;
+  border: 2px solid #b68b78;
+  border-radius: 30px;
+  padding: 8px 13px;
+  font-weight: 800;
+  white-space: nowrap;
+  box-shadow: 0 3px #d6b49c
+}
+
+.map-pin span {
+  color: #c76f80
+}
+
+.map-pin:hover {
+  background: #f5c9ce
+}
+
+.journey-stories {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  gap: 20px
+}
+
+.journey-story {
+  display: flex;
+  align-items: center;
+  gap: 5%;
+  padding: 25px 5%;
+  background: #fff4df;
+  border: 2px solid #b68b78;
+  border-radius: 24px;
+  scroll-margin-top: 20px
+}
+
+.journey-story:nth-child(even) {
+  flex-direction: row-reverse;
+  background: #f3d1d9
+}
+
+.journey-story img {
+  width: 25%;
+  max-width: 200px
+}
+
+.journey-story div {
+  flex: 1
+}
+
+.journey-story h2 {
+  font-size: clamp(24px, 3vw, 40px);
+  margin: 8px 0
+}
+
+.journey-story p {
+  line-height: 1.7
+}
+
+.journey-story a {
+  font-weight: bold;
+  text-decoration: underline
+}
+
+.journey-story:target {
+  outline: 3px solid #c76f80
+}
+
+@media(max-width:600px) {
+  .guide-pane {
+    padding: 8px
+  }
+
+  .guide-tab {
+    padding: 14px 4px
+  }
+
+  .map-pin {
+    font-size: 10px;
+    padding: 3px 5px
+  }
+
+  .journey-story {
+    padding: 16px;
+    gap: 12px
+  }
+
+  .journey-story img {
+    width: 25%
+  }
+
+  .journey-hint {
+    font-size: 14px
+  }
+}
+
+.guide-shell .taste-pane {
+  display: block
+}
+
+.guide-shell .book-pane {
+  display: none
+}
+
+.guide-shell>a:first-child {
+  background: #efb0b9
+}
+
+.guide-shell:has(.book-pane:target, .book-pane :target) .taste-pane {
+  display: none
+}
+
+.guide-shell:has(.book-pane:target, .book-pane :target) .book-pane {
+  display: block
+}
+
+.guide-shell:has(.book-pane:target, .book-pane :target)>a:first-child {
+  background: #fff4df
+}
+
+.guide-shell:has(.book-pane:target, .book-pane :target)>a:nth-child(2) {
+  background: #efb0b9
+}
+
+.pin-usa {
+  left: 26%;
+  top: 36%
+}
+
+.pin-france {
+  left: 47%;
+  top: 36%
+}
+
+.pin-germany {
+  left: 51%;
+  top: 30%
+}
+
+.pin-italy {
+  left: 53%;
+  top: 42%
+}
+
+.pin-japan {
+  left: 87%;
+  top: 43%
+}
+
+/* 선택하지 않은 국가의 빵 정보 숨기기 */
+.journey-story {
+  display: none;
+}
+
+/* 선택한 국가의 빵 정보만 표시하기 */
+.journey-story:target {
+  display: flex;
+}
+
+/* 클릭한 국가의 선택 색상 유지 */
+body:has(#usa:target) .pin-usa,
+body:has(#france:target) .pin-france,
+body:has(#germany:target) .pin-germany,
+body:has(#italy:target) .pin-italy,
+body:has(#japan:target) .pin-japan {
+  background-color: #f5c9ce;
+}
